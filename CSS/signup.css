@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: url('/img/SIH4.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.form-container {
+    width: 280px;
+    margin: 70px auto;
+    background: rgba(255, 255, 255, 0.93);
+    border-radius: 16px;
+    padding: 24px 26px;
+    box-shadow: 0px 18px 40px rgba(0,0,0,0.18);
+    border: 1px solid #8BC34A;
+    backdrop-filter: blur(6px);
+}
+
+.form-title {
+    text-align: center;
+    margin: 0 0 18px;
+    color: #4CAF50;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.input-box {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #BFC5C2;
+    font-size: 0.9rem;
+}
+
+.action-button {
+    width: 100%;
+    background-color: #8BC34A;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.action-button:hover {
+    background-color: #7CB342;
+}
+
+.form-text {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 0.9rem;
+}
+
+.form-link {
+    color: #4CAF50;
+    font-weight: 600;
+}
+
+/* message box */
+.message { display: none; font-size: 0.85rem; border-radius: 6px; padding: 10px; margin-bottom: 10px; }
+.message.error { background: #ffdddd; color: #d8000c; border: 1px solid #d8000c; }
+.message.success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
